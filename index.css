@@ -1,0 +1,414 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --text-color: white;
+  --bg-color-orange: #ffc107;
+  --bg-color-green: #188058;
+}
+
+#scanParent {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(20px);
+  /* position: fixed; */
+  width: 100%;
+  /* position: absolute; */
+  /* height: 70px; */
+  padding: 5px;
+  border-bottom: 1px solid rgb(193, 190, 190);
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+
+  #logoSearch {
+    width: 750px;
+    /* height: 60px; */
+    /* border: 2px solid rgb(17, 92, 4); */
+    display: flex;
+    padding: 5px;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+
+    #logo {
+      width: 200px;
+      height: 50px;
+      overflow: hidden;
+
+      img {
+        width: 100%;
+        height: 100%;
+      }
+    }
+
+    #search {
+      width: 450px;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      /* border: 1px solid black; */
+
+      #searchIcon {
+        position: absolute;
+        /* width: 100%; */
+        width: 33%;
+        z-index: 3;
+        height: 20px;
+        display: flex;
+        justify-content: end;
+        align-items: center;
+
+        /* margin-left: 10px; */
+        /* border: 1px solid black; */
+      }
+      input {
+        width: 100%;
+        height: 100%;
+        border-radius: 10px;
+        border: 1px solid rgb(196, 194, 194);
+        padding-left: 30px;
+      }
+      input:focus {
+        outline: none;
+        border: 1px solid red;
+      }
+      input::placeholder {
+        color: rgb(227, 16, 16);
+      }
+    }
+  }
+
+  #callReport {
+    width: 350px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    #call {
+      width: 150px;
+      height: 40px;
+      background-color: var(--bg-color-green);
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      #icons {
+        color: var(--text-color);
+      }
+    }
+    #report {
+      width: 120px;
+      height: 40px;
+      background-color: var(--bg-color-orange);
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      img {
+        width: 15px;
+        height: 20px;
+      }
+    }
+  }
+}
+
+#About {
+  width: 100%;
+  /* height: 50px; */
+  background-color: #188058;
+  display: flex;
+  justify-content: end;
+
+  #List {
+    color: var(--text-color);
+    width: 850px;
+    font-weight: 800;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    /* padding: 5px; */
+    .book {
+      background-color: black;
+      height: 50px;
+      padding-left: 3px;
+      padding-right: 3px;
+      display: flex;
+      width: 132px;
+      justify-content: center;
+      align-items: center;
+    }
+    .HealthPackages1,
+    .HealthPackages2,
+    .HealthPackages4,
+    .HealthPackages5 {
+      height: 50px;
+      padding-left: 3px;
+      padding-right: 3px;
+      display: flex;
+      width: 100px;
+      justify-content: center;
+      align-items: center;
+      &:hover {
+        background-color: black;
+        cursor: pointer;
+      }
+    }
+
+    .HealthPackages3 {
+      height: 50px;
+      padding-left: 3px;
+      padding-right: 3px;
+      display: flex;
+      width: 160px;
+      justify-content: center;
+      align-items: center;
+      &:hover {
+        background-color: black;
+        cursor: pointer;
+      }
+    }
+    .HealthPackages2 {
+      width: 140px;
+    }
+  }
+}
+
+#ScanBgImg {
+  /* position: sticky;
+  z-index: -1; */
+  top: 50px;
+  width: 100%;
+  height: 500px;
+  background-image: url("./bgImg/imgi_93_CT-Scan-home-page-green-1.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation-name: animate;
+  animation-duration: 30s;
+  animation-iteration-count: infinite;
+  /* animation-timing-function: ease-in-out; */
+
+  #formParent {
+    width: 90%;
+    /* height: 400px; */
+    display: flex;
+    padding: 5px;
+    justify-content: end;
+    align-items: center;
+  }
+  #form {
+    width: 500px;
+    /* height: 350px; */
+    background-color: var(--text-color);
+    border-radius: 15px;
+
+    #head {
+      text-align: center;
+      padding-top: 10px;
+      line-height: 23px;
+      color: var(--bg-color-green);
+    }
+    #border {
+      width: 100%;
+      height: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: end;
+
+      div {
+        width: 80px;
+        height: 2px;
+        background-color: rgb(141, 130, 130);
+      }
+    }
+
+    #inputs {
+      width: 100%;
+      /* height: 300px; */
+      line-height: 70px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+
+      input {
+        width: 450px;
+        padding: 8px;
+        border: 2px solid var(--bg-color-green);
+        border-radius: 5px;
+
+        &::placeholder {
+          color: #000000;
+        }
+      }
+    }
+
+    #Submitting {
+      font-size: 13px;
+      display: flex;
+      justify-content: center;
+      line-height: 24px;
+
+      padding-top: 10px;
+      padding-bottom: 10px;
+      #by {
+        width: 90%;
+        /* background-color: rgb(168, 16, 41); */
+      }
+    }
+
+    #submitBtn {
+      width: 100%;
+      height: 80px;
+
+      button {
+        width: 200px;
+        padding: 10px;
+        border-radius: 10px;
+        border: none;
+        font-weight: 700;
+        background-color: var(--bg-color-orange);
+      }
+    }
+  }
+}
+
+#secondParent {
+  /* position: absolute;
+  width: 100%;
+  z-index: -1;
+  margin-top: 100px; */
+}
+
+/* 2d , 3d  */
+
+#formParent:hover #form {
+  /* background-color: red; */
+  /* transform: scale(-1.2); */
+  transition: 1s;
+  /* position: static; */
+  /* z-index: -1; */
+}
+#card {
+  width: 200px;
+  height: 200px;
+  border: 1px solid black;
+  overflow: hidden;
+  /* animation-name: animate; */
+  /* animation-duration: 5s; */
+  /* animation-iteration-count: infinite; */
+  /* animation-timing-function: es; */
+  /* animation: ; */
+  /* &:hover {
+    transform: translate(300px) rotateZ(360deg) scale(-1.4);
+    transition: 4s;
+  } */
+  #banner {
+    width: 100%;
+    height: 100%;
+
+    &:hover {
+      /* transform: scale(1.2); */
+    }
+  }
+}
+
+/* 4s = 100%  25% */
+@keyframes animate {
+  30% {
+    /* transform: translate(400px); */
+    background-image: url("./bgImg/imgi_5_MRI.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+  60% {
+    /* transform: translateY(200px); */
+    background-image: url("./bgImg/imgi_93_CT-Scan-home-page-green-1.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+
+  90% {
+    /* transform: rotate(360deg); */
+    background-image: url("./bgImg/imgi_9_1-Stop.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+}
+/* This is Mediaquery setup  */
+
+@media (max-width: 1000px) {
+  #formParent {
+    display: none !important;
+  }
+}
+
+@media (max-width: 1150px) {
+  #scanParent {
+    justify-content: space-around !important;
+  }
+}
+@media (max-width: 900px) {
+  #ScanBgImg {
+    height: 340px !important;
+  }
+  #List {
+    font-size: 12px;
+  }
+}
+@media (max-width: 800px) {
+  #logoSearch {
+    width: 320px !important;
+  }
+}
+
+@media (max-width: 700px) {
+  #ScanBgImg {
+    height: 240px !important;
+  }
+}
+
+@media (max-width: 450px) {
+  #ScanBgImg {
+    height: 200px !important;
+  }
+}
+
+@media (max-width: 550px) {
+  #search {
+    width: 290px;
+    display: flex;
+    /* border: 1px solid black; */
+    justify-content: center;
+    input {
+      width: 70% !important;
+      height: 100%;
+      border-radius: 10px;
+      border: 1px solid rgb(196, 194, 194);
+      padding-left: 30px;
+    }
+  }
+}
+
+@media (max-width: 400px) {
+  #logoSearch {
+    width: 100%;
+    justify-content: space-around !important;
+  }
+}
